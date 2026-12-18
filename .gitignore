@@ -1,0 +1,12 @@
+_nguon/
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+# dữ liệu kế toán thật không bao giờ đưa lên git
+du-lieu/
+ket-qua/
+*.xlsx
+*.xls
+*.csv
+!2-ke-toan/**/*.csv
